@@ -1,0 +1,11 @@
+: -fontSize=large;
+changeBg:none;
+intro:棋盘陀顶峰 -fontSize=large -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(60, 255, 0, 1) -animation=pixelateEffect -delayTime=3000;
+changeBg:A2.png;
+:乱石嶙峋，云海翻腾如血|身后是万丈深渊，前方是逼近的日军钢盔反光;
+胡福才:（包扎着胳膊） 班长！子弹打光了！手榴弹…只剩两颗！
+马宝玉:（撕开衣襟包扎伤口，声音沉稳）|把枪砸了。不能留给鬼子!;
+宋学义:（跪地捡石块）|用石头砸！砸死一个够本，砸死俩赚一个！
+小石头:（突然大喊）东面！有条小路！能绕到山后！
+葛振林（我）:（心头一震） 真的？还是幻觉？|那条路…侦察兵说过是断崖！
+choose:立刻否决：“那是死路！别动摇军心！”:PartA/A2A.txt|试探性问：“小石头，你确定？带路！赌一把！”:PartA/A2B.txt|沉默观察马班长反应，等待指令。:PartA/A2C.txt;

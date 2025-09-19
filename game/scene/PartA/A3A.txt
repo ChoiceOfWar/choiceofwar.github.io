@@ -1,0 +1,5 @@
+
+:打倒日本帝国主义！中国共产党万岁！;
+changeBg: -next;
+:;
+changeScene:PartA/AEnd.txt;

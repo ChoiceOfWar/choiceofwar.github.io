@@ -1,0 +1,11 @@
+
+bgm:太行山上A End.mp3 -enter=3000 -volume=40 -unlockname=太行山上;
+changeBg:AEnd....png;
+:1941年9月25日|狼牙山五壮士以生命换取群众安全转移 -fontSize=large;
+:马宝玉、胡德林、胡福才壮烈牺牲|葛振林、宋学义被山腰树枝挂住幸存，归队后继续战斗 -fontSize=large;
+:他们的名字，刻在民族脊梁之上 -fontSize=large;
+: -notend;
+intro:为增强沉浸体验与情感共鸣|本剧本在严格遵循“狼牙山五壮士”真实历史主线的基础上|艺术化增设一名虚构角色——“小石头”。|他的存在不改历史结局，只为让英雄的精神更具温度、让信仰的力量更可触摸。|谨以此角色，致敬所有无名英烈——他们或许没有留下姓名，但山河记得，人民记得。 -fontSize=small -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=pixelateEffect -delayTime=4000;
+changeBg:;
+bgm:none -enter=4000;
+end;

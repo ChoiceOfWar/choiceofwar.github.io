@@ -1,0 +1,5 @@
+:你收集了最后几颗手榴弹，准备和冲上来的敌人同归于尽;
+:这体现了牺牲精神，但未能有效击退所有敌人;
+:在你拉响手榴弹后，部分敌人被消灭，但后续敌人继续涌上，阵地最终因寡不敌众而失守，未能坚持到援军到来;
+intro:||任务失败：全员牺牲，英勇但未能守住阵地 -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 0, 0, 1) -animation=fadeIn -delayTime=1500;
+end;

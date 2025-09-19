@@ -1,0 +1,2 @@
+:日军假意谈判，突施冷枪|全员牺牲且未完成阻击任务，群众转移失败;
+changeScene:PartA/ABad.txt;

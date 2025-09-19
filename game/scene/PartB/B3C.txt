@@ -1,0 +1,6 @@
+:后退意味着将阵地拱手让给敌人;
+:美军迅速占领表面阵地并架设火力点;
+:即使援军赶到，也需要付出更大代价才能夺回;
+:你的行为被视为临阵退缩，导致战略要点丢失，影响整个战役部署;
+intro:||任务失败；背后即使祖国，你无路可退 -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 0, 0, 1) -animation=fadeIn -delayTime=1500;
+end;

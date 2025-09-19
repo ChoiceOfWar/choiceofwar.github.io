@@ -1,0 +1,5 @@
+bgm:奉献.mp3;
+intro:1937年，卢沟桥的枪声撕裂了宁静的夜空|1950年，鸭绿江畔的寒风卷起保家卫国的战旗|这不是别人的故事——|这是你血脉中奔涌的红色记忆|是你站在历史岔路口|必须亲手点燃的烽火。 -fontSize=small -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=pixelateEffect -delayTime=3000;
+intro:你是谁？|是狼牙山上英勇就义的五壮士之一？|是雪原中冻僵仍紧握钢枪的志愿军战士？|还是潜伏在敌人心脏、撕开黑暗的无名英雄？|历史不会重来，但你可以重选—— -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=pixelateEffect -delayTime=3000;
+intro:五条命运之路，等你踏出第一步 -fontSize=large -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 0, 0, 1) -animation=pixelateEffect -delayTime=3500;
+choose:绝壁忠魂:PartA/A1.txt|雪刃鏖兵:PartB/B1.txt|开发中:选择场景文件|开发中:选择场景文件|开发中:选择场景文件;

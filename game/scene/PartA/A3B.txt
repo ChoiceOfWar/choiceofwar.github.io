@@ -1,0 +1,3 @@
+
+:两人断后被俘，受尽酷刑|三人坠崖重伤被俘，叛变招供根据地位置;
+changeScene:PartA/ABad.txt;

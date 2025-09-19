@@ -1,0 +1,5 @@
+:你带着老班长和另外两名战士试图下山反击;
+:然而，刚离开阵地不久，就遭到美军坦克机枪和步兵火力的集中射击，小组瞬间伤亡殆尽，你也身负重伤;
+:阵地因失去指挥和骨干力量，在美军随后的进攻中迅速失守;
+intro:||任务失败：冒险出击，导致阵地失守 -fontSize=large -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 0, 0, 1) -animation=fadeIn -delayTime=1500;
+end;

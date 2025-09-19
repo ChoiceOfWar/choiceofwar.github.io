@@ -1,0 +1,6 @@
+Game_name:新的游戏;
+Game_key:f265de87ff14988;
+Title_img:Mainmenu.png;
+Title_bgm:MainMenu.mp3;
+Textbox_theme:imss;
+Game_Logo:Mainmenu.png;

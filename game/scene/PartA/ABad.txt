@@ -1,0 +1,5 @@
+
+changeBg:none -next;
+:;
+changeBg:ABad.png;
+choose:扭转时空!:PartA/A3.txt;
